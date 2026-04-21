@@ -1,0 +1,26 @@
+.env
+.env.local
+.env.*.local
+*.local
+
+# Node
+node_modules/
+dist/
+build/
+*.log
+.npm/
+.pnp
+.pnp.js
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Build artifacts
+*.tar.gz
+*.zip
+coverage/
+.nyc_output/
