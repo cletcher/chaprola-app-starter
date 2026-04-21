@@ -1,0 +1,13 @@
+{
+  "name": "hello",
+  "description": "Minimal Chaprola starter app — a single-input notes page with per-user scoping.",
+  "entry": "frontend/index.html",
+  "requires": {
+    "files": ["notes"],
+    "programs": ["HELLO"]
+  },
+  "auth": {
+    "mode": "user",
+    "allowGuest": false
+  }
+}
