@@ -1,0 +1,9 @@
+.env
+.env.local
+.env.*.local
+*.local
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
