@@ -1,0 +1,25 @@
+.env
+.env.local
+.env.*.local
+*.local
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.log
+.npm/
+.pnp
+.pnp.js
+
+# Vite
+*.local
+.vite/
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+.idea/
